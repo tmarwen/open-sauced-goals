@@ -3,30 +3,30 @@
     "full_name": "rsocket/rsocket-java",
     "stargazers_count": 2381,
     "open_issues_count": 62,
-    "forks_count": 352
+    "forks_count": 351
   },
   {
     "full_name": "graphql-java/graphql-java",
-    "stargazers_count": 6216,
-    "open_issues_count": 61,
-    "forks_count": 1154
+    "stargazers_count": 6215,
+    "open_issues_count": 63,
+    "forks_count": 1155
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 15997,
-    "open_issues_count": 2858,
-    "forks_count": 3379
+    "stargazers_count": 15994,
+    "open_issues_count": 2914,
+    "forks_count": 3377
   },
   {
     "full_name": "apache/camel",
-    "stargazers_count": 6416,
-    "open_issues_count": 40,
-    "forks_count": 5186
+    "stargazers_count": 6422,
+    "open_issues_count": 32,
+    "forks_count": 5192
   },
   {
     "full_name": "apache/camel-examples",
     "stargazers_count": 487,
     "open_issues_count": 1,
-    "forks_count": 384
+    "forks_count": 385
   }
 ]
