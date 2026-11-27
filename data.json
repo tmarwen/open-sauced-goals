@@ -1,32 +1,32 @@
 [
   {
     "full_name": "rsocket/rsocket-java",
-    "stargazers_count": 2381,
+    "stargazers_count": 2382,
     "open_issues_count": 62,
-    "forks_count": 351
+    "forks_count": 350
   },
   {
     "full_name": "graphql-java/graphql-java",
-    "stargazers_count": 6215,
-    "open_issues_count": 63,
-    "forks_count": 1155
+    "stargazers_count": 6216,
+    "open_issues_count": 62,
+    "forks_count": 1162
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 15994,
-    "open_issues_count": 2914,
-    "forks_count": 3377
+    "stargazers_count": 16005,
+    "open_issues_count": 2899,
+    "forks_count": 3381
   },
   {
     "full_name": "apache/camel",
-    "stargazers_count": 6422,
-    "open_issues_count": 32,
-    "forks_count": 5192
+    "stargazers_count": 6427,
+    "open_issues_count": 94,
+    "forks_count": 5201
   },
   {
     "full_name": "apache/camel-examples",
     "stargazers_count": 487,
-    "open_issues_count": 1,
+    "open_issues_count": 2,
     "forks_count": 385
   }
 ]
