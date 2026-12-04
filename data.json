@@ -8,25 +8,25 @@
   {
     "full_name": "graphql-java/graphql-java",
     "stargazers_count": 6215,
-    "open_issues_count": 64,
-    "forks_count": 1171
+    "open_issues_count": 63,
+    "forks_count": 1173
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 16016,
-    "open_issues_count": 2940,
-    "forks_count": 3389
+    "stargazers_count": 16025,
+    "open_issues_count": 2885,
+    "forks_count": 3395
   },
   {
     "full_name": "apache/camel",
-    "stargazers_count": 6428,
-    "open_issues_count": 46,
-    "forks_count": 5207
+    "stargazers_count": 6432,
+    "open_issues_count": 50,
+    "forks_count": 5208
   },
   {
     "full_name": "apache/camel-examples",
     "stargazers_count": 487,
-    "open_issues_count": 2,
+    "open_issues_count": 4,
     "forks_count": 384
   }
 ]
