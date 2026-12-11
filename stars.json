@@ -1,8 +1,8 @@
 [
   {
     "full_name": "sunnah-com/api",
-    "stargazers_count": 526,
-    "open_issues_count": 70,
+    "stargazers_count": 527,
+    "open_issues_count": 69,
     "forks_count": 99
   },
   {
@@ -13,15 +13,15 @@
   },
   {
     "full_name": "TarteelAI/quranic-universal-library",
-    "stargazers_count": 1187,
-    "open_issues_count": 419,
-    "forks_count": 155
+    "stargazers_count": 1193,
+    "open_issues_count": 429,
+    "forks_count": 157
   },
   {
     "full_name": "Comfy-Org/ComfyUI",
-    "stargazers_count": 150464,
-    "open_issues_count": 5789,
-    "forks_count": 18027
+    "stargazers_count": 150899,
+    "open_issues_count": 5812,
+    "forks_count": 18099
   },
   {
     "full_name": "1rgs/jsonformer",
@@ -31,39 +31,39 @@
   },
   {
     "full_name": "zed-industries/zed",
-    "stargazers_count": 96540,
-    "open_issues_count": 3000,
-    "forks_count": 12053
+    "stargazers_count": 96706,
+    "open_issues_count": 2752,
+    "forks_count": 12107
   },
   {
     "full_name": "tcgoetz/GarminDB",
-    "stargazers_count": 3370,
-    "open_issues_count": 17,
-    "forks_count": 303
+    "stargazers_count": 3371,
+    "open_issues_count": 15,
+    "forks_count": 304
   },
   {
     "full_name": "onlook-dev/onlook",
-    "stargazers_count": 28223,
-    "open_issues_count": 37,
-    "forks_count": 2232
+    "stargazers_count": 28270,
+    "open_issues_count": 40,
+    "forks_count": 2238
   },
   {
     "full_name": "OffcierCia/DeFi-Developer-Road-Map",
     "stargazers_count": 10912,
-    "open_issues_count": 26,
-    "forks_count": 1345
+    "open_issues_count": 28,
+    "forks_count": 1347
   },
   {
     "full_name": "anthropics/courses",
-    "stargazers_count": 23644,
+    "stargazers_count": 23702,
     "open_issues_count": 95,
-    "forks_count": 2735
+    "forks_count": 2760
   },
   {
     "full_name": "Mail-0/Zero",
-    "stargazers_count": 10924,
+    "stargazers_count": 10927,
     "open_issues_count": 18,
-    "forks_count": 1336
+    "forks_count": 1333
   },
   {
     "full_name": "langchain-ai/langsmith-docs",
@@ -73,13 +73,13 @@
   },
   {
     "full_name": "FiloSottile/mkcert",
-    "stargazers_count": 60088,
+    "stargazers_count": 60120,
     "open_issues_count": 183,
-    "forks_count": 3197
+    "forks_count": 3199
   },
   {
     "full_name": "holepunchto/bare",
-    "stargazers_count": 1257,
+    "stargazers_count": 1259,
     "open_issues_count": 0,
     "forks_count": 42
   },
@@ -91,15 +91,15 @@
   },
   {
     "full_name": "langchain-ai/langchain",
-    "stargazers_count": 150520,
-    "open_issues_count": 822,
-    "forks_count": 25247
+    "stargazers_count": 150657,
+    "open_issues_count": 825,
+    "forks_count": 25269
   },
   {
     "full_name": "ConsenSys-archive/ganache",
-    "stargazers_count": 2618,
+    "stargazers_count": 2619,
     "open_issues_count": 410,
-    "forks_count": 660
+    "forks_count": 659
   },
   {
     "full_name": "FiloSottile/keygen",
@@ -110,26 +110,26 @@
   {
     "full_name": "cartesi/machine-emulator",
     "stargazers_count": 115,
-    "open_issues_count": 82,
+    "open_issues_count": 77,
     "forks_count": 47
   },
   {
     "full_name": "actions/setup-go",
     "stargazers_count": 1788,
     "open_issues_count": 47,
-    "forks_count": 690
+    "forks_count": 691
   },
   {
     "full_name": "etherparty/explorer",
-    "stargazers_count": 636,
+    "stargazers_count": 635,
     "open_issues_count": 33,
     "forks_count": 414
   },
   {
     "full_name": "blockscout/blockscout",
-    "stargazers_count": 4789,
-    "open_issues_count": 174,
-    "forks_count": 3235
+    "stargazers_count": 4794,
+    "open_issues_count": 175,
+    "forks_count": 3233
   },
   {
     "full_name": "pascaldekloe/etherstream",
@@ -139,9 +139,9 @@
   },
   {
     "full_name": "air-verse/air",
-    "stargazers_count": 24167,
-    "open_issues_count": 4,
-    "forks_count": 1012
+    "stargazers_count": 24178,
+    "open_issues_count": 6,
+    "forks_count": 1007
   },
   {
     "full_name": "eko/monday",
@@ -151,32 +151,32 @@
   },
   {
     "full_name": "ethereum/go-ethereum",
-    "stargazers_count": 51503,
-    "open_issues_count": 546,
-    "forks_count": 22110
+    "stargazers_count": 51504,
+    "open_issues_count": 543,
+    "forks_count": 22123
   },
   {
     "full_name": "OffchainLabs/prysm",
-    "stargazers_count": 3790,
-    "open_issues_count": 456,
+    "stargazers_count": 3791,
+    "open_issues_count": 449,
     "forks_count": 1390
   },
   {
     "full_name": "FuelLabs/fuel-core",
-    "stargazers_count": 56718,
-    "open_issues_count": 222,
-    "forks_count": 2873
+    "stargazers_count": 56714,
+    "open_issues_count": 224,
+    "forks_count": 2872
   },
   {
     "full_name": "foundry-rs/foundry",
-    "stargazers_count": 10799,
-    "open_issues_count": 243,
-    "forks_count": 2763
+    "stargazers_count": 10805,
+    "open_issues_count": 240,
+    "forks_count": 2773
   },
   {
     "full_name": "ethereum-lists/chains",
-    "stargazers_count": 9835,
-    "open_issues_count": 130,
-    "forks_count": 8316
+    "stargazers_count": 9837,
+    "open_issues_count": 136,
+    "forks_count": 8321
   }
 ]
